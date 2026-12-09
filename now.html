@@ -9,16 +9,18 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="now.css">
 </head>
+<header>
+     <a href="index.html" class="btn">back</a>
+    <nav class="navbar">
+           
+        </nav>
+    </header>
 <body>
-
-    <!-- Main Container Button to Open Order Panel -->
     <div class="order-trigger-container">
         <button class="btn main-order-btn" onclick="openOrderModal()">
             <i class="fas fa-shopping-basket"></i> Order Now
         </button>
-    </div>
-
-    <!-- Order Now Overlay Screen Modals -->
+    </div> 
     <div class="order-modal-overlay" id="orderModal">
         <div class="order-modal-card">
             <div class="modal-header">
@@ -27,10 +29,8 @@
             </div>
             
             <div class="modal-body-content">
-                <!-- Menu Selection Stream -->
                 <div class="menu-selection-list">
                     
-                    <!-- Item 1 -->
                     <div class="menu-order-item">
                         <img src="https://b.zmtcdn.com/data/reviews_photos/964/f7440676cf5cfe75889a44dfb1f0c964_1539852269.jpg" alt="Chicken Biryani">
                         <div class="item-details">
@@ -44,7 +44,6 @@
                         </div>
                     </div>
 
-                    <!-- Item 2 -->
                     <div class="menu-order-item">
                         <img src="https://content.jdmagicbox.com/comp/salem/e5/0427px427.x427.190408211538.y3e5/catalogue/salem-rr-biriyani-seelanaickenpatti-salem-multicuisine-restaurants-646fh7va52.jpg" alt="Mutton Biryani">
                         <div class="item-details">
@@ -57,8 +56,6 @@
                             <button type="button" class="qty-btn" onclick="updateQty('mutton', 1)">+</button>
                         </div>
                     </div>
-
-                    <!-- Item 3 -->
                     <div class="menu-order-item">
                         <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=800&auto=format&fit=crop" alt="Veg Biryani">
                         <div class="item-details">
@@ -74,8 +71,6 @@
 
                 </div>
             </div>
-
-            <!-- Total Valuation Sticky Footer -->
             <div class="modal-footer">
                 <div class="total-price-row">
                     <span>Grand Total:</span>
@@ -87,8 +82,6 @@
             </div>
         </div>
     </div>
-
-    <!-- Script Processing Interactions -->
     <script>
         const pricingTier = { chicken: 199, mutton: 299, veg: 149 };
         const cartValues = { chicken: 0, mutton: 0, veg: 0 };
